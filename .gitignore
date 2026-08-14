@@ -1,0 +1,45 @@
+# ==========================================================
+# NumTool-C - .gitignore
+# Derleme artıklarını ve gereksiz sistem/IDE dosyalarını
+# versiyon kontrolü dışında tutmak için oluşturulmuştur.
+# ==========================================================
+
+# ---- Derlenmiş çalıştırılabilir dosyalar ----
+numtool
+numtool.exe
+*.exe
+*.out
+*.bin
+
+# ---- Object / derleme ara dosyaları ----
+*.o
+*.obj
+*.a
+*.so
+*.lib
+*.dll
+
+# ---- Debug / hata ayıklama dosyaları ----
+*.dSYM/
+*.pdb
+*.ilk
+
+# ---- IDE / Editör klasörleri ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- İşletim sistemi kaynaklı dosyalar ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Program çıktı dosyaları (opsiyonel test çıktıları) ----
+output.txt
+*.log
+
+# ---- Yedek / geçici dosyalar ----
+*.bak
+*.tmp
