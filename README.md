@@ -119,12 +119,9 @@ program prints an explanatory message and exits with a non-zero status code.
 
 ---
 
-## 👥 Team
-
-| Name                | Role                                  |
-|---------------------|----------------------------------------|
-| **Ali Tutkaç**      | Core logic, parser & main module        |
-| **Murad Ismayilzada** | Math utilities & testing               |
+## 👥 Authors
+* **ALİ TUTKAÇ** - [alitutkac](https://github.com/alitutkac)
+* **MAHAMMAD ISMAYILZADA** - [ismayilzada-m](https://github.com/ismayilzada-m)
 
 ---
 
